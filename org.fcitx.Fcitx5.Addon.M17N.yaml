@@ -34,8 +34,8 @@ modules:
   - name: m17n-db
     sources:
       - type: archive
-        url: https://download-mirror.savannah.gnu.org/releases/m17n/m17n-db-1.8.19.tar.gz
-        sha256: d17213d3a8178857b4b5e06cd549178bf9bcc1f77af61d730e696d846556c231
+        url: https://download-mirror.savannah.gnu.org/releases/m17n/m17n-db-1.8.20.tar.gz
+        sha256: d68038ad8ed9bd6f6bce0cfb2180002a7d76d24fef440733f7f37e80c17eb0e6
         x-checker-data:
           type: anitya
           project-id: 1869
