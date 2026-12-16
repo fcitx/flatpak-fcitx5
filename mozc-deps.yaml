@@ -3,57 +3,45 @@
   dest: bazel-deps
   sha256: 4314e2a7cbac89cac25a2f2322870f343d81579756ceff7f431803c2c9090195
 - type: file
-  url: https://github.com/abseil/abseil-py/archive/refs/tags/v2.1.0.tar.gz
+  url: https://github.com/abseil/abseil-py/archive/refs/tags/v2.4.0.tar.gz
   dest: bazel-deps
-  sha256: 8a3d0830e4eb4f66c4fa907c06edf6ce1c719ced811a12e26d9d3162f8471758
-- type: file
-  url: https://github.com/astral-sh/python-build-standalone/releases/download/20251031/cpython-3.11.14+20251031-aarch64-unknown-linux-gnu-install_only.tar.gz
-  dest: bazel-deps
-  sha256: 510edb027527413c4249256194cb8ad2590b52dd93f7123b4cb341aff5d05894
-- type: file
-  url: https://github.com/astral-sh/python-build-standalone/releases/download/20251031/cpython-3.11.14+20251031-x86_64-unknown-linux-gnu-install_only.tar.gz
-  dest: bazel-deps
-  sha256: 60f0bd473d861cc45d3401d9914e47ccb9fa037f88a91879ed517a62042b8477
+  sha256: 190418ea571aa09a0d91b08e3f71a2598337821dcec3f24872f44a140e8499ee
 - type: file
   url: https://github.com/bats-core/bats-core/archive/v1.10.0.tar.gz
   dest: bazel-deps
   sha256: a1a9f7875aa4b6a9480ca384d5865f1ccf1b0b1faead6b47aa47d79709a5c5fd
 - type: file
-  url: https://github.com/bazel-contrib/bazel-lib/releases/download/v2.22.5/bazel-lib-v2.22.5.tar.gz
+  url: https://github.com/bazel-contrib/bazel-lib/releases/download/v3.1.0/bazel-lib-v3.1.0.tar.gz
   dest: bazel-deps
-  sha256: 94e192033ca8027f26de71c9000a67ef9c73695c2b88e2c559045170917ead0c
+  sha256: fd0fe4df9b6b7837d5fd765c04ffcea462530a08b3d98627fb6be62a693f4e12
 - type: file
-  url: https://github.com/bazel-contrib/bazel-lib/releases/download/v3.0.0/bazel-lib-v3.0.0.tar.gz
+  url: https://github.com/bazel-contrib/bazel_features/releases/download/v1.55.0/bazel_features-v1.55.0.tar.gz
   dest: bazel-deps
-  sha256: 6fd3b1e1a38ca744f9664be4627ced80895c7d2ee353891c172f1ab61309c933
-- type: file
-  url: https://github.com/bazel-contrib/bazel_features/releases/download/v1.50.0/bazel_features-v1.50.0.tar.gz
-  dest: bazel-deps
-  sha256: 094367e732ece23f334eaf84089a720b861d053beeba6a6a68356d3aee1dc32b
+  sha256: 2ed1fdce7e51ba2149dfab73eab6e402217c8e27d17e1d4a48d4d86bdd9eaef6
 - type: file
   url: https://github.com/bazel-contrib/rules_go/releases/download/v0.60.0/rules_go-v0.60.0.zip
   dest: bazel-deps
   sha256: 86d3dc8f59d253524f933aaf2f3c05896cb0b605fc35b460c0b4b039996124c6
 - type: file
-  url: https://github.com/bazel-contrib/rules_python/releases/download/1.9.0/rules_python-1.9.0.tar.gz
+  url: https://github.com/bazel-contrib/rules_python/releases/download/2.5.2/rules_python-2.5.2.tar.gz
   dest: bazel-deps
-  sha256: 098ba13578e796c00c853a2161f382647f32eb9a77099e1c88bc5299333d0d6e
+  sha256: 44e988b012873b47c710f53bfcd561e023f90417eb2991da61cf9205e2f16f6a
 - type: file
-  url: https://github.com/bazel-contrib/tar.bzl/releases/download/v0.5.1/tar.bzl-v0.5.1.tar.gz
+  url: https://github.com/bazel-contrib/supply-chain/releases/download/v0.0.7/supply-chain-v0.0.7.tar.gz
   dest: bazel-deps
-  sha256: b47e3c83a0c1440ce335aa1ae18753da6eb7cd551d4946fa303de2abde07e20b
+  sha256: 8f27dc7393e3f3bdc793bdc4ba36d67a63c22cc9d38cc65d3204654974ea4563
 - type: file
   url: https://github.com/bazelbuild/apple_support/releases/download/2.4.0/apple_support.2.4.0.tar.gz
   dest: bazel-deps
   sha256: 9f2ee0d23bf46b1c8ac88cea73ab13d415f340ec777e1e68841e09153880a67e
 - type: file
-  url: https://github.com/bazelbuild/bazel-skylib/releases/download/1.9.0/bazel-skylib-1.9.0.tar.gz
+  url: https://github.com/bazelbuild/bazel-skylib/releases/download/1.9.2/bazel-skylib-1.9.2.tar.gz
   dest: bazel-deps
-  sha256: 3b5b49006181f5f8ff626ef8ddceaa95e9bb8ad294f7b5d7b11ea9f7ddaf8c59
+  sha256: 37cdfbc6faefea94f7b37760a305c98c08981116c2bc9e821e3b423221fad8c8
 - type: file
-  url: https://github.com/bazelbuild/platforms/releases/download/1.0.0/platforms-1.0.0.tar.gz
+  url: https://github.com/bazelbuild/platforms/releases/download/1.1.0/platforms-1.1.0.tar.gz
   dest: bazel-deps
-  sha256: 3384eb1c30762704fbe38e440204e114154086c8fc8a8c2e3e28441028c019a8
+  sha256: dbad4a23abcca6171e47b79edc53bd6a41067a3b75f9e8b104656b459ff25046
 - type: file
   url: https://github.com/bazelbuild/rules_android/releases/download/v0.7.1/rules_android-v0.7.1.tar.gz
   dest: bazel-deps
@@ -75,17 +63,21 @@
   dest: bazel-deps
   sha256: 6ef26d4f978e8b4cf5ce1d47532d70cb62cd18431227a1c8007c8f7843243c06
 - type: file
-  url: https://github.com/bazelbuild/rules_kotlin/releases/download/v2.2.2/rules_kotlin-v2.2.2.tar.gz
+  url: https://github.com/bazelbuild/rules_kotlin/releases/download/v2.3.20/rules_kotlin-v2.3.20.tar.gz
   dest: bazel-deps
-  sha256: 411db26afb3492cc8351b5b5349931522afe2c54f2651b6d127730a1256d0f60
+  sha256: 13d5b767d697473ced9b55547a18a6ab65ab3fae5440555deee8a44c886b50aa
 - type: file
   url: https://github.com/bazelbuild/rules_license/releases/download/1.0.0/rules_license-1.0.0.tar.gz
   dest: bazel-deps
   sha256: 26d4021f6898e23b82ef953078389dd49ac2b5618ac564ade4ef87cced147b38
 - type: file
-  url: https://github.com/bazelbuild/rules_pkg/releases/download/1.2.0/rules_pkg-1.2.0.tar.gz
+  url: https://github.com/bazelbuild/rules_pkg/releases/download/1.4.0/rules_pkg-1.4.0.tar.gz
   dest: bazel-deps
-  sha256: b5c9184a23bb0bcff241981fd9d9e2a97638a1374c9953bb1808836ce711f990
+  sha256: 9d4909fbd40a105d92871972910f58359e39cf9cc4e109aca2e2729c8b0cbecc
+- type: file
+  url: https://github.com/bazelbuild/rules_rust/releases/download/0.69.0/rules_rust-0.69.0.tar.gz
+  dest: bazel-deps
+  sha256: bbc764c252d061281b2359277a4d46480e2dcfaf72afc1ce6e00ada58ccbfd4c
 - type: file
   url: https://github.com/bazelbuild/rules_shell/releases/download/v0.6.1/rules_shell-v0.6.1.tar.gz
   dest: bazel-deps
@@ -107,18 +99,22 @@
   dest: bazel-deps
   sha256: 3adc97d8e19e1168a6cdcb2fce759d0e9e613a9a3b630cc180aecfd56ae81eaf
 - type: file
+  url: https://github.com/jvolkman/toml.bzl/releases/download/v0.4.1/toml.bzl-v0.4.1.tar.gz
+  dest: bazel-deps
+  sha256: 46fab1d526b6da6ecb24b17b958d1f391c569053557daf2697eace3a593dcee9
+- type: file
   url: https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz
   dest: bazel-deps
   sha256: 9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23
 - type: file
-  url: https://github.com/protocolbuffers/protobuf/releases/download/v34.1/protobuf-34.1.bazel.tar.gz
+  url: https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protobuf-37.0.bazel.tar.gz
   dest: bazel-deps
-  sha256: 9f0933ad12abb0a8957b3b64aefc34774ccbe57f77f890c66cb4067519bb83c1
+  sha256: d1d9b86d029c772cf8260a504fca9b258edd0df50cef9a0bdf354b265539d44b
 - type: file
-  url: https://github.com/protocolbuffers/protobuf/releases/download/v34.1/protoc-34.1-linux-aarch_64.zip
+  url: https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-aarch_64.zip
   dest: bazel-deps
-  sha256: 31c5e9e3c7bf013cf41fb97765ee255c140024a6b175b6cc9b64beddd7c23ba7
+  sha256: 65c266336ad9eaa4ba9eea385ba33f226286dedb04f299bc428f359bafa78460
 - type: file
-  url: https://github.com/protocolbuffers/protobuf/releases/download/v34.1/protoc-34.1-linux-x86_64.zip
+  url: https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-x86_64.zip
   dest: bazel-deps
-  sha256: af27ea66cd26938fe48587804ca7d4817457a08350021a1c6e23a27ccc8c6904
+  sha256: afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88
