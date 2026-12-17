@@ -7,6 +7,14 @@
   dest: bazel-deps
   sha256: 190418ea571aa09a0d91b08e3f71a2598337821dcec3f24872f44a140e8499ee
 - type: file
+  url: https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10+20261026-aarch64-unknown-linux-gnu-install_only.tar.gz
+  dest: bazel-deps
+  sha256: dcc31ce7b9ddbbffac160da7fff0cc069054f43eca52382a7d0eebf94e985b88
+- type: file
+  url: https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10+20261026-x86_64-unknown-linux-gnu-install_only.tar.gz
+  dest: bazel-deps
+  sha256: 1b38024924eb7f4cf0cab45d7b871d1f1991354190fccd2625ac7529a43786e2
+- type: file
   url: https://github.com/bats-core/bats-core/archive/v1.10.0.tar.gz
   dest: bazel-deps
   sha256: a1a9f7875aa4b6a9480ca384d5865f1ccf1b0b1faead6b47aa47d79709a5c5fd
