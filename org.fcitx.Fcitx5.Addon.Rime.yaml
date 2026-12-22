@@ -49,11 +49,11 @@ modules:
         commit: 49c36d6d1b637962900ac0be4e9fc78b5c09ef33
       - type: git
         url: https://github.com/lotem/librime-octagram.git
-        commit: dfcc15115788c828d9dd7b4bff68067d3ce2ffb8
+        commit: 57d18b9f58e5284bd891d559f6bdd16cf60341e9
         dest: plugins/librime-octagram
       - type: git
         url: https://github.com/hchunhui/librime-lua
-        commit: e3912a4b3ac2c202d89face3fef3d41eb1d7fcd6
+        commit: 6da5d6cedb853380ed1b5b9b6979cb1a9c028353
         dest: plugins/librime-lua
       - type: git
         url: https://github.com/rime/librime-charcode
