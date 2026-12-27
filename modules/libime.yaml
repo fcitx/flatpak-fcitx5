@@ -8,8 +8,8 @@ sources:
     sha256: 06808333b9173e5374cf2cb5afc12d08f5625bf9abb536489cac376fc05f2e7f
     dest: data
   - type: file
-    url: https://download.fcitx-im.org/data/dict-20261225.tar.zst
-    sha256: 6a344f9bd6361841cba883341d8f58712be6a734a59cca517243ac851ff4ae00
+    url: https://download.fcitx-im.org/data/dict-20261226.tar.zst
+    sha256: a6d5683badeda0e3cdf0c0668fee8d7adac9c25585e636a41e9627e8983aab2c
     dest: data
   - type: file
     url: https://download.fcitx-im.org/data/table-20240108.tar.zst
