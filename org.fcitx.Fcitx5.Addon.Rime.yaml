@@ -40,13 +40,13 @@ modules:
     sources:
       - type: git
         url: https://github.com/rime/librime
-        tag: 1.19.1
+        tag: 1.19.2
         x-checker-data:
           type: anitya
           project-id: 228902
           stable-only: true
           tag-template: ${version}
-        commit: 5365634b5c127be7eff693669de5c6973df2e575
+        commit: 4e056fe1ee3bf55b92c53835f661919c499e98c2
       - type: git
         url: https://github.com/lotem/librime-octagram.git
         commit: 57d18b9f58e5284bd891d559f6bdd16cf60341e9
